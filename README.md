@@ -43,9 +43,17 @@ Amazon internal sales or revenue data.
   72.1% of recorded purchase value.
 
 ## Project Structure
+
+- Amazon_Ecommerce_SQL_Analysis.ipynb
 - analysis_queries.sql
-- outputs/
-- visualizations/
+- customer_segments.csv
+- monthly_analysis.csv
+- top_categories.csv
+- top_products.csv
+- customer_segments.png
+- monthly_trend.png
+- top_categories.png
+- top_products.png
 - README.md
 
 ## Limitations
